@@ -1,6 +1,8 @@
 # Contrast Lab
 
-![Contrast Lab: a coral text color on white fails body text at 3.21 to 1, with the best fix, #d24445 at 4.51 to 1, offered beside it.](public/og-image.png)
+![Contrast Lab checking gray #777777 text on white: 4.47 to 1, failing AA body text but passing large text and icons, with the best fix, #767676 at 4.54 to 1, and #595959 to reach AAA, offered beside the preview.](docs/screenshot.webp)
+
+_The live tool at jayfox.design/lab/contrast-lab (screenshot, December 2026)._
 
 Check a text color and a background against the WCAG 2.2 contrast rules, see the math, and get
 the **nearest colors that pass** instead of just a fail. Or check a whole palette at once and
